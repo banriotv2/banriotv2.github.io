@@ -4,166 +4,68 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>my bio</title>
-<style>
-@font-face{font-family:Julia;src:url("JuliaMono-Regular.woff2") format("woff2")}
-html{background:#000;color:#ddd;-webkit-text-size-adjust:100%;text-size-adjust:100%}
-body{margin:0;min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:24px;padding:24px 12px;box-sizing:border-box}
-.block{width:max-content;font-family:Julia,"DejaVu Sans Mono",Consolas,monospace;line-height:1.2;white-space:pre;font-variant-ligatures:none}
-.line{height:1.2em}
-.c{display:inline-block;width:1ch;height:1.2em;vertical-align:top}
-.c.wide{width:2ch;text-align:center}
-a{color:inherit;text-decoration:none}
-a:hover,a:focus-visible{background:#333;outline:none}
-.glow{text-shadow:0 0 .25em currentColor,0 0 .7em currentColor}
-.rainbow{animation:rainbow 3s linear infinite}
-.wave{animation:wave 1.6s ease-in-out infinite}
-.pulse{animation:pulse 2s ease-in-out infinite}
-.blink{animation:blink 1s steps(1) infinite}
-.fire{animation:fire .9s ease-in-out infinite alternate}
-.ice{animation:ice 2.4s ease-in-out infinite alternate}
-.glitch{animation:glitch 2.5s steps(1) infinite}
-.shine{animation:shine 3s linear infinite}
-@keyframes rainbow{0%,100%{color:#f55}17%{color:#fa0}33%{color:#ff5}50%{color:#5f5}67%{color:#5ff}83%{color:#a6f}}
-@keyframes wave{50%{transform:translateY(-.25em)}}
-@keyframes pulse{50%{opacity:.25}}
-@keyframes blink{50%{opacity:0}}
-@keyframes fire{0%{color:#f20}50%{color:#f80}100%{color:#fd3}}
-@keyframes ice{0%{color:#38f}100%{color:#dff}}
-@keyframes glitch{0%,100%{transform:none}92%{transform:translateX(.3ch);color:#0ff}95%{transform:translateX(-.3ch);color:#f0f}}
-@keyframes shine{8%{color:#fff;text-shadow:0 0 .6em #fff}16%{color:inherit;text-shadow:none}}
-@media (prefers-reduced-motion:reduce){.c{animation:none!important}}
-</style>
+<style>html{background:#000}</style>
 </head>
 <body>
 
-<!-- ============ EDIT YOUR BIO BELOW ============
-  &#ff0000      color everything after it
-  &[rainbow]    effects: rainbow wave pulse blink fire ice glitch shine
-  &[glow]       glow (stacks with a color or effect)
-  &[reset]      back to normal
-  &[block]      on its own line: start a new, separately centered piece
-  &[link:https://example.com]text&[/link]
--->
 <script type="text/plain" id="bio">
-&#00ff9c&[glow]
- /\_/\
-( o.o )
- > ^ <
 &[block]
-&[rainbow]       ▄▄▄▄        ▄█████▄▄        ▄██▌   ▄            ▄▄▄█████▄   ▄██▄       ▀▀▀█▄▄      ▀███████████
-&[rainbow]    ▄▀▀▀████▌    ▄█████▀▀▀██▄    ▄█████    █▄        ▄███▀ ▀███▀  ▀▀████          ▀██▄       ▄███▀  ▀
-&[rainbow]        ▄██▀    █████     ▐██   ███████▌  ▐███▀     ████   ▄██▀      ███▌   ▄▄█▀   ████▄   ▄████
-&[rainbow]   ▄▄▄█▀▀▀     ████▀     ▄██▀  ████▀▐██▌  ███      ████ ▄▄███▄       ▐██▌  ███      ████▌ ▐████
-&[rainbow]     ▀████▄   ▐███  ▄██████▌  ▐███   ███▄███      ▐██████▀▀████▄      ██▌ ▐██▌      ▐████ ████▌
-&[rainbow] ▄▀    ████▌  ▐██▌      ▄██   ▐██▌   █████▀       ▐████▀   ▐████▌     ██   ███▄     ████▌ █████
-&[rainbow]▐█▄   ▄████    ██      ▐███▌   ██    ███▀          ███▌     ████▌     █▌    ▀███▄▄▄████▀  █████
-&[rainbow] ▀██████▀▀      ▀▄      ▀█▀     ▀▄   ▀▀             ▀█       ▀▀▀     ▀         ▀▀▀▀▀▀▀    ████▀
-&[rainbow]    ▄▄▄     ▄        ▄   ▄░       ▄▄   ▄▀░█▄    ▄▄     ▄▄▄
-&[rainbow] ▀▓█ ▀██▄ ▄▓░▀█▀▄  ▄▓░▄ ▓░█    ▀▀░▀▄█▄  ▀▀▀  ▄▓▒▀▀██▄ ▀▀▓░█▀▀
-&[rainbow] ▓▒░▀▄░▀  ░░█  ░█▀ ▓░█▀▄▒█░    ▄▓░  ░▄ ▀▓▒░▀ ▓▒░  ░█░   ▒█▒ 
-&[rainbow] ▒██  ░█▄ ▒██▀▄░█▄ ▄██  ░░▒    ▒░█▄▀▒▄  ▒░█  ░░█  ▒█▒   ░█▓ 
-&[rainbow] ░█▄▄ █▄▀ ░██  ▄▀   ▀▄  ░▒▓    ░██▀ ░█ ▄░█▄▄ ▀▄█▄▄█▄▀   █▄▀ 
-&[rainbow] ▄▀ ▀▀▀   █▀             ▀█    ▀▄█  █▀  ▄▀      ▀▀      ▀   
-&[rainbow]                                 ▀  ▀
+&[glow]&[rainbow]  &[reset]██▀▀▀█▄    ██▀▀▀██    ██▀▀▀▄▄        ██▀▀▀██    ▀██▀    ██▀▀▀██    ██████  
+&[glow]&[rainbow]█ &[reset]██ &[glow]&[rainbow]█&[reset] ██ &[glow]&[rainbow]██&[reset] ██ &[glow]&[rainbow]█&[reset] ██ &[glow]&[rainbow]██&[reset] ██ &[glow]&[rainbow]█&[reset] ██ &[glow]&[rainbow]██████&[reset] ██ &[glow]&[rainbow]█&[reset] ██ &[glow]&[rainbow]███&[reset] ██ &[glow]&[rainbow]███&[reset] ██ &[glow]&[rainbow]█&[reset] ██ &[glow]&[rainbow]██▄▄&[reset] ██ &[glow]&[rainbow]▄▄█&[reset]
+&[glow]&[rainbow]█ &[reset]██ &[glow]&[rainbow]▀&[reset] ██ &[glow]&[rainbow]██&[reset] ██ &[glow]&[rainbow]▀&[reset] ██ &[glow]&[rainbow]██&[reset] ██ &[glow]&[rainbow]█&[reset] ██ &[glow]&[rainbow]██████&[reset] ██ &[glow]&[rainbow]█&[reset] ██ &[glow]&[rainbow]███&[reset] ██ &[glow]&[rainbow]███&[reset] ██ &[glow]&[rainbow]█&[reset] ██ &[glow]&[rainbow]████&[reset] ██ &[glow]&[rainbow]███&[reset]
+&[glow]&[rainbow]█ &[reset]██████▀ &[glow]&[rainbow]██&[reset] ███████ &[glow]&[rainbow]██&[reset] ██ &[glow]&[rainbow]█&[reset] ██ &[glow]&[rainbow]██████&[reset] ██ &[glow]&[rainbow]▀&[reset] ██ &[glow]&[rainbow]███&[reset] ██ &[glow]&[rainbow]███&[reset] ██ &[glow]&[rainbow]█&[reset] ██ &[glow]&[rainbow]████&[reset] ██ &[glow]&[rainbow]███&[reset]
+&[glow]&[rainbow]█ &[reset]██ &[glow]&[rainbow]▄&[reset] ██ &[glow]&[rainbow]██&[reset] ██ &[glow]&[rainbow]▄&[reset] ██ &[glow]&[rainbow]██&[reset] ██ &[glow]&[rainbow]█&[reset] ██ &[glow]&[rainbow]██████&[reset] ██████  &[glow]&[rainbow]███&[reset] ██ &[glow]&[rainbow]███&[reset] ██ &[glow]&[rainbow]█&[reset] ██ &[glow]&[rainbow]████&[reset] ██ &[glow]&[rainbow]███&[reset]
+&[glow]&[rainbow]█ &[reset]██ &[glow]&[rainbow]█&[reset] ██ &[glow]&[rainbow]██&[reset] ██ &[glow]&[rainbow]█&[reset] ██ &[glow]&[rainbow]██&[reset] ██ &[glow]&[rainbow]█&[reset] ██ &[glow]&[rainbow]██████&[reset] ██ &[glow]&[rainbow]▄&[reset] ██ &[glow]&[rainbow]███&[reset] ██ &[glow]&[rainbow]███&[reset] ██ &[glow]&[rainbow]█&[reset] ██ &[glow]&[rainbow]████&[reset] ██ &[glow]&[rainbow]███&[reset]
+&[glow]&[rainbow]█ &[reset]██ &[glow]&[rainbow]█&[reset] ██ &[glow]&[rainbow]██&[reset] ██ &[glow]&[rainbow]█&[reset] ██ &[glow]&[rainbow]██&[reset] ██ &[glow]&[rainbow]█&[reset] ██ &[glow]&[rainbow]██████&[reset] ██ &[glow]&[rainbow]█&[reset] ██ &[glow]&[rainbow]███&[reset] ██ &[glow]&[rainbow]███&[reset] ██ &[glow]&[rainbow]█&[reset] ██ &[glow]&[rainbow]████&[reset] ██ &[glow]&[rainbow]███&[reset]
+&[glow]&[rainbow]█ &[reset]██ &[glow]&[rainbow]█&[reset] ██ &[glow]&[rainbow]██&[reset] ██ &[glow]&[rainbow]█&[reset] ██ &[glow]&[rainbow]██&[reset] ██ &[glow]&[rainbow]█&[reset] ██ &[glow]&[rainbow]██████&[reset] ██ &[glow]&[rainbow]█&[reset] ██ &[glow]&[rainbow]███&[reset] ██ &[glow]&[rainbow]███&[reset] ██ &[glow]&[rainbow]█&[reset] ██ &[glow]&[rainbow]████&[reset] ██ &[glow]&[rainbow]███&[reset]
+&[glow]&[rainbow]▀ &[reset]██▄▄▄█▀ &[glow]&[rainbow]▀▀&[reset] ██ &[glow]&[rainbow]▀&[reset] ██ &[glow]&[rainbow]▀▀&[reset] ██ &[glow]&[rainbow]▀&[reset] ██ &[glow]&[rainbow]▀▀▀▀▀▀&[reset] ██ &[glow]&[rainbow]▀&[reset] ██ &[glow]&[rainbow]▀▀&[reset] ▄██▄ &[glow]&[rainbow]▀▀&[reset] ██▄▄▄██ &[glow]&[rainbow]▀▀▀▀&[reset] ██ &[glow]&[rainbow]▀▀▀&[reset]
+&[\block]&[newline]
+&[block]
+&#ff5555&[type]Thank you for checking out my bio cutie&[reset]
+&[\block]
+
+&[block]
+Im a pretty private person, I like to code random things.
+&[\block]
+
+&[block]
+Python     &#8AFF59━━━━━━━━━━━━━━━━━━━━&[reset] &#FFD800&[shine]100%&[reset]
+HTML5      &#8AFF59━━━━━━━━━━━━━━━━━━━━&[reset] &#C9FFB263%&[reset]
+Java       &#8AFF59━━━━━━━━━━━━━━━━━━━━&[reset] &#C9FFB271%&[reset]
+C#         &#8AFF59━━━━━━━━━━━━━━━━━━━━&[reset] &#C9FFB231%&[reset]
+&[\block]
+
+&[block]
+&#888888&[table]
+Project | Version | Link
+&#00ff9c&[decode]WRAITH REMASTERED | 1.0.0 | &#87FF42&[link:https://github.com/banriotv2/project-one]view&[/link]
+&#ffffffMotherless v2 | 1.8.2 | &#FF4242view
+&[\table]
+&[\block]
+
+
+&[block]&#050505Developed by BanRioT&[\block]
 
 &[reset]  hi, i'm &#ffaa00your-name&[reset]
   i write code \ make things
-&[rainbow]═══════════════════════
-&[block]
+&[glow]&[rainbow]═══════════════════════
 &#55ffff[ &[link:https://github.com/yourname]github&[/link] ]   &#aa88ff[ &[link:https://discord.com]discord&[/link] ]
-&[block]
-&[fire]▓▒░ stay raw ░▒▓
+&[fire]On fire text!
+
+&#ff55aa&[shine]█████ SHINE TEST █████
+&#55ffff&[shine]this text glistens
+
+&#ffff55&[sparkle]✦ sparkle ✦&[reset]    &#ff5555&[hearts]♥ hearts ♥
+&[reset]&[snow]❄ snow ❄&[reset]    &#ff8800&[embers]▲ embers ▲&[reset]    &#55aaff&[bubbles]○ bubbles ○
+
+&[reset]&[shake]shake&[reset]  &[bounce]bounce&[reset]  &[spin]spin&[reset]  &[wave]&[rainbow]wave+rainbow
+&[reset]&#00ff9c&[decode]decoding this line...
+&[reset]&[type]typed out one letter at a time_
+&[\block]
+this line is outside a block, so it stays put
 </script>
 
 <main id="out"></main>
-
-<script>
-const BASE = 18; // largest font size in px
-const TOKEN = /&#([0-9a-f]{6})|&\[(rainbow|wave|pulse|blink|fire|ice|glitch|shine|glow|reset|block|\/link|link:https?:[^\]\s]+)\]/gi;
-const WIDE = /\p{Emoji_Presentation}|\uFE0F|[\u1100-\u115F\u2E80-\uA4CF\uAC00-\uD7A3\uF900-\uFAFF\uFF00-\uFF60]/u;
-const seg = new Intl.Segmenter();
-
-function parse(src) {
-  const blocks = [[[]]];
-  let color = "", fx = "", glow = false, link = "";
-  const line = () => blocks.at(-1).at(-1);
-  const text = s => {
-    for (const { segment: ch } of seg.segment(s.replace(/\t/g, "    "))) {
-      if (ch === "\n" || ch === "\r\n") blocks.at(-1).push([]);
-      else line().push({ ch, color, fx, glow, link });
-    }
-  };
-  let last = 0;
-  for (const m of src.matchAll(TOKEN)) {
-    text(src.slice(last, m.index));
-    last = m.index + m[0].length;
-    if (m[1]) { color = "#" + m[1]; fx = ""; continue; }
-    const t = m[2], k = t.toLowerCase();
-    if (k === "block") {
-      color = fx = ""; glow = false;
-      blocks.push([[]]);
-      if (src[last] === "\n") last++;
-    }
-    else if (k === "reset") { color = fx = ""; glow = false; }
-    else if (k === "glow") glow = true;
-    else if (k === "/link") link = "";
-    else if (k.startsWith("link:")) link = t.slice(5);
-    else fx = k;
-  }
-  text(src.slice(last));
-  return blocks;
-}
-
-// Center the whole piece as one rectangle: cut blank edges and shared indent only
-function tidy(lines) {
-  for (const l of lines) while (l.length && !l.at(-1).ch.trim()) l.pop();
-  while (lines.length && !lines[0].length) lines.shift();
-  while (lines.length && !lines.at(-1).length) lines.pop();
-  let indent = Infinity;
-  for (const l of lines) if (l.length) indent = Math.min(indent, l.findIndex(c => c.ch.trim()));
-  return lines.map(l => l.slice(indent));
-}
-
-function draw(lines) {
-  const block = document.createElement("div");
-  block.className = "block";
-  lines.forEach((cells, row) => {
-    const div = block.appendChild(document.createElement("div"));
-    div.className = "line";
-    let a = null;
-    cells.forEach((c, col) => {
-      const s = document.createElement("span");
-      s.textContent = c.ch;
-      s.className = "c" + (WIDE.test(c.ch) ? " wide" : "") + (c.ch.trim() ? (c.fx ? " " + c.fx : "") + (c.glow ? " glow" : "") : "");
-      if (c.color) s.style.color = c.color;
-      if (["rainbow", "wave", "shine"].includes(c.fx)) s.style.animationDelay = (col + row) * 0.08 - 10 + "s";
-      if (["fire", "ice", "glitch"].includes(c.fx)) s.style.animationDelay = -Math.random() * 3 + "s";
-      if (!c.link) { a = null; div.append(s); return; }
-      if (!a || a.getAttribute("href") !== c.link) {
-        a = div.appendChild(document.createElement("a"));
-        a.href = c.link;
-      }
-      a.append(s);
-    });
-  });
-  return block;
-}
-
-// Shrink wide art to fit the screen instead of wrapping it
-function fit() {
-  const room = document.documentElement.clientWidth - 24;
-  for (const b of document.querySelectorAll(".block")) {
-    b.style.fontSize = BASE + "px";
-    const w = b.getBoundingClientRect().width;
-    if (w > room) b.style.fontSize = BASE * room / w * 0.99 + "px";
-  }
-}
-
-const source = document.getElementById("bio").textContent.replace(/\r/g, "");
-document.getElementById("out").replaceWith(...parse(source).map(tidy).filter(l => l.length).map(draw));
-document.fonts.ready.then(fit);
-addEventListener("resize", fit);
-fit();
-</script>
+<script src="bio.js"></script>
 </body>
 </html>
